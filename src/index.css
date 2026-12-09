@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #0F172A;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #1E293B;
+  --color-on-secondary: #F8FAFC;
+  --color-amber: #F59E0B;
+  --color-amber-hover: #D97706;
+  --color-on-amber: #0F172A;
+  --color-accent: #EA580C;
+  --color-accent-hover: #C2410C;
+  --color-on-accent: #FFFFFF;
+  --color-prime: #0284C7;
+  --color-success: #15803D;
+  --color-background: #F1F5F9;
+  --color-foreground: #0F172A;
+  --color-card: #FFFFFF;
+  --color-muted: #E2E8F0;
+  --color-muted-foreground: #475569;
+  --color-border: #CBD5E1;
+  --color-destructive: #DC2626;
+  --font-heading: 'Rubik', 'Noto Sans TC', system-ui, sans-serif;
+  --font-body: 'Nunito Sans', 'Noto Sans TC', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--color-foreground);
+    background-color: var(--color-background);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+
+  button,
+  a,
+  select,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom sleek horizontal scrollbar for carousels */
+.scrollbar-thin-x::-webkit-scrollbar {
+  height: 6px;
+}
+.scrollbar-thin-x::-webkit-scrollbar-track {
+  background: #E2E8F0;
+  border-radius: 9999px;
+}
+.scrollbar-thin-x::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 9999px;
+}
+.scrollbar-thin-x::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}
